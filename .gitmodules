@@ -1,0 +1,3 @@
+[submodule "gitar-tour"]
+	path = gitar-tour
+	url = https://github.com/emmanuel-difede-sonarsource/gitar-tour.git

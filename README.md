@@ -12,6 +12,8 @@ Open the `index.html` file, or the published page at https://emmanuel-difede-son
 
 An internet connection is required (Three.js and fonts are loaded from CDNs). Logos are embedded in the page.
 
+From the Gitar panel, **Open the Gitar tour** opens the Gitar presentation full screen on the same page; `Esc` or **← Sonar Coding Loops** brings you back.
+
 | Action | Control |
 |---|---|
 | Next / previous step | `→` / `←` (or Space, PageDown / PageUp) |
@@ -23,5 +25,7 @@ An internet connection is required (Three.js and fonts are loaded from CDNs). Lo
 Deep links open a specific view directly: `#2` (loop 2), `#2.1` (loop 2, first product), `#2.1.1` (the SonarQube Enterprise deep dive), `#2.2.1` (the Advanced Security deep dive). Add `?instant` to skip the intro animation.
 
 ## Editing the content
+
+Clone with `git clone --recursive`: the Gitar tour lives in the `gitar-tour/` submodule and is embedded into `index.html` by `python3 tools/embed-gitar-tour.py` (rerun it after updating the submodule).
 
 All text lives in the `LOOPS` array at the top of the script in `index.html` (the "Content — edit here" block). All of it is shown to customers, and every product claim must come from an official Sonar source.
