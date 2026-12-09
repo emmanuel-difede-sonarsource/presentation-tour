@@ -32,7 +32,8 @@ def svg_uri(m):
 
 
 html = re.sub(r'design/gitar/[\w./-]+\.svg', svg_uri, html)
-left = re.findall(r'design/gitar/[^"\'\s)]*', html)
+# Glob patterns (e.g. gitar-icon-*.svg in a code comment) are prose, not loadable paths.
+left = [r for r in re.findall(r'design/gitar/[^"\'\s)]*', html) if '*' not in r]
 if left:
     sys.exit(f'unresolved design/gitar references: {sorted(set(left))}')
 
