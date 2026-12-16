@@ -924,7 +924,7 @@ const LOOPS = [
         // one bullet per capability, each ending with its availability
         what: ['<b>Dependencies (SCA)</b>: vulnerabilities, license policy and malicious-package risks, with reachability<em class="st">Enterprise and higher</em>',
                '<b>Container images</b>: risks in the OS packages, runtimes and libraries you ship<em class="st">GA on Cloud, Server soon</em>',
-               '<b>Cryptography (CBOM)</b>: an inventory of the cryptography you use and your post-quantum readiness<em class="st">Alpha on Cloud, Server soon</em>'],
+               '<b>Cryptography (CBOM)</b>: an inventory of the cryptography you use and your post-quantum readiness<em class="st">Beta on Cloud and Server</em>'],
         // animated diagram shown instead of `runs`: SonarQube sends the dependencies found during analysis to the Sonar backend,
         // which matches them against public databases, enriches and processes them, then sends prioritized risks back
         sca: {
@@ -998,8 +998,9 @@ const LOOPS = [
           ],
           ecosystems: ['Java', 'Kotlin', 'Python', 'Go', 'PHP', 'C', 'C++', 'TypeScript', 'JavaScript', 'C#', 'VB.NET'],
           notes: { title: 'Availability', items: [
-            '<em class="only">Cloud</em><b>Alpha</b>: names, screens and rules may change',
-            '<em class="only">Server</em>Coming soon',
+            '<em class="only">Cloud</em><b>Beta</b>',
+            '<em class="only">Server</em><b>Beta</b> from SonarQube Server 2026.6',
+            '<b>Your feedback is welcome</b>: it shapes the next improvements, delivered fast',
             'Needs a <b>CI-based analysis</b>: projects with automatic analysis get no CBOM, so upload one instead',
           ] },
         }],
@@ -1235,14 +1236,15 @@ const LOOPS = [
               ]],
               ['LLM models', [
                 { hl: ['GPT-6.1 Sol Daybreak Blue'], note: 'The default model on Cloud, from OpenAI’s Daybreak program for cyber defense. Run by the Sonar Foundation Agent.' },
-                { hl: ['Claude Opus 4.8', 'Claude Sonnet 4.6'], note: 'Both required: Opus as primary, Sonnet as secondary model.' },
+                { hl: ['Claude Opus 4.8', 'Claude Sonnet 4.6', 'Kimi K3', 'GLM 5.3'], note: 'Claude: both required, Opus as primary and Sonnet as secondary model. Open-weight models: Kimi K3 and GLM 5.3, from 2026.6.' },
               ]],
               ['LLM providers', [
                 { chips: ['OpenAI, via Sonar'], note: 'Hosted by Sonar: no LLM key or tokens to manage.' },
-                { chips: ['Anthropic', 'AWS Bedrock', 'Azure AI Foundry', 'OpenAI-compatible gateway'], note: 'Your own provider and key, serving both models.' },
+                { chips: ['Anthropic', 'AWS Bedrock', 'Azure AI Foundry', 'OpenAI-compatible gateway'], note: 'Your own provider and key, serving the models you select.' },
               ]],
               ['DevOps platforms', [
-                { hl: ['GitHub', 'GitLab', 'Azure DevOps'], note: 'Same on Cloud and Server. Bitbucket-bound projects aren’t supported.' },
+                { hl: ['GitHub', 'GitLab', 'Azure DevOps'], note: 'Bitbucket-bound projects aren’t supported.' },
+                { hl: ['GitHub', 'GitLab', 'Azure DevOps', 'Bitbucket Cloud', 'Bitbucket Data Center'], note: 'Bitbucket added in 2026.6.' },
               ]],
             ],
           },
